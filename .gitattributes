@@ -1,0 +1,4 @@
+*.ml linguist-language=Text
+src/Milenguaje*.java linguist-generated=true
+src/*.interp linguist-generated=true
+src/*.tokens linguist-generated=true
