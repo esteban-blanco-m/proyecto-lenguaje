@@ -1,0 +1,18 @@
+entero n;
+entero a;
+entero b;
+entero i;
+entero temp;
+
+n = 51;
+a = 0;
+b = 1;
+i = 0;
+
+mientras (i < n) {
+    imprimir(a);
+    temp = a + b;
+    a = b;
+    b = temp;
+    i = i + 1;
+}

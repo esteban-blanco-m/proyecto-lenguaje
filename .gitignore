@@ -1,0 +1,11 @@
+*.class
+*.jar
+*.tokens
+*.interp
+.antlr/
+.idea/
+.vscode/
+.claude/
+.cursor/
+CLAUDE.md
+AGENTS.md
